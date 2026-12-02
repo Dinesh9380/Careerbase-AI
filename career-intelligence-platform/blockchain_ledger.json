@@ -1,0 +1,18 @@
+[
+  {
+    "index": 0,
+    "timestamp": 1700000000.0,
+    "transactions": [
+      {
+        "type": "GENESIS",
+        "issuer": "0x0000000000000000000000000000000000000000",
+        "credential_id": "GENESIS-BLOCK",
+        "credential_hash": "2d4e19b0ae321fa0be3c7524641a664f03fe6d6dc35f2842ed3160cbe6ca6eff",
+        "timestamp": 1700000000.0
+      }
+    ],
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce": 0,
+    "hash": "faad23e2a6afbe142463286f4249c1883c81261f9bc537f9544d1858f58491da"
+  }
+]

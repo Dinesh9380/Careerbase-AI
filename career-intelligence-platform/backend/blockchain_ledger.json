@@ -1,0 +1,360 @@
+[
+  {
+    "index": 0,
+    "timestamp": 1700000000.0,
+    "transactions": [
+      {
+        "type": "GENESIS",
+        "issuer": "0x0000000000000000000000000000000000000000",
+        "credential_id": "GENESIS-BLOCK",
+        "credential_hash": "2d4e19b0ae321fa0be3c7524641a664f03fe6d6dc35f2842ed3160cbe6ca6eff",
+        "timestamp": 1700000000.0
+      }
+    ],
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce": 0,
+    "hash": "faad23e2a6afbe142463286f4249c1883c81261f9bc537f9544d1858f58491da"
+  },
+  {
+    "index": 1,
+    "timestamp": 1789997862.5633512,
+    "transactions": [
+      {
+        "tx_id": "0xbde43ea33aad4ab903bc278ab4e271e49461aa0f86ce4fd74eb9cbce53ef7d3a",
+        "credential_id": "CRED-2026-EDU-8492",
+        "student_id": 1,
+        "title": "Verified Skill Assessment: Python & Machine Learning",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "db5f82b8dd38234265c1a62252dd9852cd77077fc4adc8e7b782d877d9963f15",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1789997862.5633512
+      }
+    ],
+    "previous_hash": "faad23e2a6afbe142463286f4249c1883c81261f9bc537f9544d1858f58491da",
+    "nonce": 72,
+    "hash": "0014ac891e4766ac962e694564a63deeaa430282f4c9f8e48940b1e8797c4ba9"
+  },
+  {
+    "index": 2,
+    "timestamp": 1789999224.1497092,
+    "transactions": [
+      {
+        "tx_id": "0x6e373d7360767aefd61a2f1c156b117b5675feebe7b23f5e8ce134dd57c37cb1",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1789999224.1497092
+      }
+    ],
+    "previous_hash": "0014ac891e4766ac962e694564a63deeaa430282f4c9f8e48940b1e8797c4ba9",
+    "nonce": 440,
+    "hash": "007a61ee75db3305550bef5ab7feca4068bd6851b4a6fdd73ec89cce3285d572"
+  },
+  {
+    "index": 3,
+    "timestamp": 1789999255.4997475,
+    "transactions": [
+      {
+        "tx_id": "0x3992e8c8c3d5bd0dcf9cfef27e15ac17ad454fa7b2a353ef150e929cb5c4d773",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1789999255.4997475
+      }
+    ],
+    "previous_hash": "007a61ee75db3305550bef5ab7feca4068bd6851b4a6fdd73ec89cce3285d572",
+    "nonce": 555,
+    "hash": "0015459d6506ce6dcf74ed2564ecef7b31ffbbae5b56b50228d299c3bcb906ee"
+  },
+  {
+    "index": 4,
+    "timestamp": 1789999295.7180195,
+    "transactions": [
+      {
+        "tx_id": "0xefc20ea62c24ba5416a6f38422c32ec8dc049886d542898886b5ece59e678460",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1789999295.7180195
+      }
+    ],
+    "previous_hash": "0015459d6506ce6dcf74ed2564ecef7b31ffbbae5b56b50228d299c3bcb906ee",
+    "nonce": 1310,
+    "hash": "00a1970243ca73baa2e802bd5c355b40b6f9e7a3a2eeac69adb176f2d153d962"
+  },
+  {
+    "index": 5,
+    "timestamp": 1789999317.1883507,
+    "transactions": [
+      {
+        "tx_id": "0x3d2a68c9f6c74cf6a314a143d19f22336065bb21a9cf915ce05b91e47645f81a",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1789999317.1883507
+      }
+    ],
+    "previous_hash": "00a1970243ca73baa2e802bd5c355b40b6f9e7a3a2eeac69adb176f2d153d962",
+    "nonce": 314,
+    "hash": "00e0056d975dfcee47f074043696a0d1a0d04216bf29915b9c83f1c90c9dff8f"
+  },
+  {
+    "index": 6,
+    "timestamp": 1789999386.2721267,
+    "transactions": [
+      {
+        "tx_id": "0x3846ac3b731f93c6f6d4f3277ce4b84cddabee657893b383e50dbbf77339db10",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1789999386.2721267
+      }
+    ],
+    "previous_hash": "00e0056d975dfcee47f074043696a0d1a0d04216bf29915b9c83f1c90c9dff8f",
+    "nonce": 153,
+    "hash": "00d83d64c816459975f84269a981ef58a8d61f2f143ef175b74d93beb8f0199c"
+  },
+  {
+    "index": 7,
+    "timestamp": 1790013485.4437673,
+    "transactions": [
+      {
+        "tx_id": "0x3d5af2d3d5dbb2390355cb4f68da647e1e29e10a289a93263e4c28c371d9214a",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1790013485.4437673
+      }
+    ],
+    "previous_hash": "00d83d64c816459975f84269a981ef58a8d61f2f143ef175b74d93beb8f0199c",
+    "nonce": 101,
+    "hash": "002fbd2ed605f043436fa236e5276344616e145e8545d93981124ce96c76f5ae"
+  },
+  {
+    "index": 8,
+    "timestamp": 1790155515.360196,
+    "transactions": [
+      {
+        "tx_id": "0x2a486ea1500a8ae8440ba55008be3dfa01f81fd467932c4e255bd67a4cbdc95c",
+        "credential_id": "CRED-2026-A51A7B31",
+        "student_id": 6,
+        "title": "Advanced Python & Machine Learning Competency",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "3d10a6e2c60cc48448e8ad8cd623f48cd1d42bab46ea86bdd63e0d2573193156",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1790155515.360196
+      }
+    ],
+    "previous_hash": "002fbd2ed605f043436fa236e5276344616e145e8545d93981124ce96c76f5ae",
+    "nonce": 173,
+    "hash": "00b4abf8d42821ef55a8fc4105f5de3b5bec1c87bd632c50c79de74b84c932f6"
+  },
+  {
+    "index": 9,
+    "timestamp": 1790156741.4343357,
+    "transactions": [
+      {
+        "tx_id": "0x753189670931d889c4d3d274ed3e06e7e777e29519912b6c1672ba4291198864",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1790156741.4343357
+      }
+    ],
+    "previous_hash": "00b4abf8d42821ef55a8fc4105f5de3b5bec1c87bd632c50c79de74b84c932f6",
+    "nonce": 644,
+    "hash": "00523706322bb77bc69520708798493fd0088d711b84e53b39dea42a872f2e8d"
+  },
+  {
+    "index": 10,
+    "timestamp": 1792682918.2567933,
+    "transactions": [
+      {
+        "tx_id": "0x4af80adf7ae4eb0ff94c14a6e96c8a3b33dd481061fb14c2eb6d958bbb17ad51",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1792682918.2567902
+      }
+    ],
+    "previous_hash": "00523706322bb77bc69520708798493fd0088d711b84e53b39dea42a872f2e8d",
+    "nonce": 66,
+    "hash": "007569f04e7172e0df78daf70f165cd5b95e6fa506727339defc062fd3355bcf"
+  },
+  {
+    "index": 11,
+    "timestamp": 1792683199.7314353,
+    "transactions": [
+      {
+        "tx_id": "0x3a8853f5982a711a73df0101a6a75bf9411e09bb8142f77df03a89f5949be91c",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1792683199.7314327
+      }
+    ],
+    "previous_hash": "007569f04e7172e0df78daf70f165cd5b95e6fa506727339defc062fd3355bcf",
+    "nonce": 457,
+    "hash": "008eb500401e03a1978bc6bd899aa79c45a461fe86ee840ea2c509acdb7a7815"
+  },
+  {
+    "index": 12,
+    "timestamp": 1796197620.5363972,
+    "transactions": [
+      {
+        "tx_id": "0x146df60da2dabcfadf71389bc0afa1c97e2ba4088644aeca95c142129e32e32a",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1796197620.536394
+      }
+    ],
+    "previous_hash": "008eb500401e03a1978bc6bd899aa79c45a461fe86ee840ea2c509acdb7a7815",
+    "nonce": 194,
+    "hash": "00172ddddd19aa9b80e00ebe893790f7edf88d1e5b5f07b4c742a17be1119bc7"
+  },
+  {
+    "index": 13,
+    "timestamp": 1796197673.4167595,
+    "transactions": [
+      {
+        "tx_id": "0xfd4ecc3cf146a65e013df4b664dfaab20786d532be650c3c5278c5dbb75106b9",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1796197673.4167564
+      }
+    ],
+    "previous_hash": "00172ddddd19aa9b80e00ebe893790f7edf88d1e5b5f07b4c742a17be1119bc7",
+    "nonce": 219,
+    "hash": "001c112c2c537221968f12013364204c8340d1e2bea8ad06bff4da63dd21bbe3"
+  },
+  {
+    "index": 14,
+    "timestamp": 1796198639.81279,
+    "transactions": [
+      {
+        "tx_id": "0x184091e2e3d1a57c581998037c49f5edfa4113e415f1bf5e81b0c5df4242701e",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1796198639.812786
+      }
+    ],
+    "previous_hash": "001c112c2c537221968f12013364204c8340d1e2bea8ad06bff4da63dd21bbe3",
+    "nonce": 20,
+    "hash": "00fb43ef7051a636b73f19c5ceaca1e49e5648e02c433e51f8c560b70789b542"
+  },
+  {
+    "index": 15,
+    "timestamp": 1796199464.9548774,
+    "transactions": [
+      {
+        "tx_id": "0x91a7a3e7ea769467a9f403ed86d201cbbd110c929a754b0744a78e1d9ea8ecf9",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1796199464.9548745
+      }
+    ],
+    "previous_hash": "00fb43ef7051a636b73f19c5ceaca1e49e5648e02c433e51f8c560b70789b542",
+    "nonce": 227,
+    "hash": "0008aea281bf7edb7afe1006e1be5ebad6cb8f43f66e1f21eeb798a5ce3b3fcf"
+  },
+  {
+    "index": 16,
+    "timestamp": 1796200068.5098345,
+    "transactions": [
+      {
+        "tx_id": "0xdcb880fbdf6e5c684ed044ea4443d252cb55fc4afff6ae6072ad442ff499bf06",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1796200068.5098314
+      }
+    ],
+    "previous_hash": "0008aea281bf7edb7afe1006e1be5ebad6cb8f43f66e1f21eeb798a5ce3b3fcf",
+    "nonce": 581,
+    "hash": "00a2fc94e3f8a992042a3d37f9191fb803d496bd750cb63509e9ba9677eb8579"
+  },
+  {
+    "index": 17,
+    "timestamp": 1796200883.9159427,
+    "transactions": [
+      {
+        "tx_id": "0xab76e374504688665141712cd4073b6128fa4d80e628d8ebace819aa7fb0d7d4",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1796200883.9159355
+      }
+    ],
+    "previous_hash": "00a2fc94e3f8a992042a3d37f9191fb803d496bd750cb63509e9ba9677eb8579",
+    "nonce": 18,
+    "hash": "00bb743d33c9571b7388ccb544c80335bc97ec53bdaa914f1a5e8b930f335e82"
+  },
+  {
+    "index": 18,
+    "timestamp": 1796202642.3948941,
+    "transactions": [
+      {
+        "tx_id": "0x9953db853d489a09c552faae494de0ceb21423e52b1ee35da05c75c7cf49f3df",
+        "credential_id": "TEST-CRED-9999",
+        "student_id": 1,
+        "title": "Test Solidity Certificate",
+        "credential_type": "Skill Assessment Certificate",
+        "credential_hash": "41ff9d4f28ab21e582b9235c84305e2a6fecd5f227ea7a8c719620890324fea5",
+        "issuer": "0x71C...EDUGUIDE_ROOT_CA",
+        "timestamp": 1796202642.3948863
+      }
+    ],
+    "previous_hash": "00bb743d33c9571b7388ccb544c80335bc97ec53bdaa914f1a5e8b930f335e82",
+    "nonce": 219,
+    "hash": "00d328f181663dec8454e15ae1aa6208610ea90cde004f24c67be7fac0824e90"
+  }
+]
